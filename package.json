@@ -1,0 +1,31 @@
+{
+  "name": "cmdicheck",
+  "version": "0.1.0",
+  "description": "Audit code for OS command injection shapes",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "cmdicheck": "bin/cmdicheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "command-injection",
+    "rce",
+    "security",
+    "audit",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
